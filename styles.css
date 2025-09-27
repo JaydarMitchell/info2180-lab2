@@ -1,0 +1,95 @@
+.container {
+    display: grid;
+    grid-template-areas: "header header header"
+                                      "content content sidebar"
+                                      "footer footer footer";
+    grid-gap:75px;
+}
+
+header{
+        grid-area:header;
+        background: #63B3ED;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        height: 300px;
+        text-align: center;
+        color:#FFFFFF;
+        p{
+            color:#FFFFFF
+        }
+        h1{
+            font-size:36px;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+
+        }
+
+}
+
+main{grid-area: content;}
+aside{grid-area: sidebar;}
+
+#baby{
+
+    border-radius: 50px;
+}
+
+h2{
+    font-size: 32px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #48BB78;
+}
+
+small{
+    color: #718096;
+
+
+}
+
+#archives{
+   color: #48BB78;
+
+}
+
+#social{
+    color: #48BB78;
+}
+
+#About{
+    color: #000000;
+
+}
+#About_div{
+    background: #E2E8F0;
+    padding:10px;
+}
+
+#book{
+    float:left;
+}
+#books{
+    float:right;
+}
+p{
+    font-size:18px;
+    color: #2D3748;
+}
+
+body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+        "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+}
+a{
+    color:#4299E1;
+
+}
+
+footer{
+    grid-area: footer;
+    background-color: #2C5282;
+}
+
+#footer_text{
+    color: #FFFFFF;
+}
